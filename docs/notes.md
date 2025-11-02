@@ -3,6 +3,8 @@
 ## TODO
 
 - [ ] Install Supabase MCP (Model Context Protocol)
+- [ ] Install Stripe MCP
+- [ ] Install Vercel MCP
 
 ## General Notes
 
